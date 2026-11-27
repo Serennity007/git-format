@@ -63,13 +63,12 @@ npx @liangzhengtao/git-format --dry-run
 # Stage a new feature
 git add src/auth/login.ts
 npx @liangzhengtao/git-format
-# → feat(auth): add new feature in src/auth/login.ts
+# → feat(src): add new feature in src/auth/login.ts
 
 # Stage a bug fix
 git add src/api/users.ts
-git commit -m "fix bug"
 npx @liangzhengtao/git-format
-# → fix(api): fix issue in src/api/users.ts
+# → fix(src): fix issue in src/api/users.ts
 
 # Stage documentation
 git add README.md

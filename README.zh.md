@@ -40,13 +40,12 @@ npx @liangzhengtao/git-format --dry-run
 # 暂存新功能
 git add src/auth/login.ts
 npx @liangzhengtao/git-format
-# → feat(auth): add new feature in src/auth/login.ts
+# → feat(src): add new feature in src/auth/login.ts
 
 # 暂存 bug 修复
 git add src/api/users.ts
-git commit -m "fix bug"
 npx @liangzhengtao/git-format
-# → fix(api): fix issue in src/api/users.ts
+# → fix(src): fix issue in src/api/users.ts
 
 # 暂存文档
 git add README.md

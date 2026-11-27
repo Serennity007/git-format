@@ -47,13 +47,12 @@ npx @liangzhengtao/git-format --dry-run
 # 新機能をステージング
 git add src/auth/login.ts
 npx @liangzhengtao/git-format
-# → feat(auth): add new feature in src/auth/login.ts
+# → feat(src): add new feature in src/auth/login.ts
 
 # バグ修正をステージング
 git add src/api/users.ts
-git commit -m "fix bug"
 npx @liangzhengtao/git-format
-# → fix(api): fix issue in src/api/users.ts
+# → fix(src): fix issue in src/api/users.ts
 
 # ドキュメントをステージング
 git add README.md

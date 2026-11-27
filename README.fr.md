@@ -47,13 +47,12 @@ npx @liangzhengtao/git-format --dry-run
 # Indexer une nouvelle fonctionnalité
 git add src/auth/login.ts
 npx @liangzhengtao/git-format
-# → feat(auth): add new feature in src/auth/login.ts
+# → feat(src): add new feature in src/auth/login.ts
 
 # Indexer une correction de bug
 git add src/api/users.ts
-git commit -m "fix bug"
 npx @liangzhengtao/git-format
-# → fix(api): fix issue in src/api/users.ts
+# → fix(src): fix issue in src/api/users.ts
 
 # Indexer de la documentation
 git add README.md
