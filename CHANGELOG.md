@@ -5,13 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## Unreleased · 2026-10-30
+## [Unreleased]
+
+## [1.0.1] - 2026-11-27
 
 - Help/version exit before Git access; unknown options fail instead of committing. Previously, `--help` could create a commit.
 - JSON stdout is parseable for previews, empty indexes and real commits. Commit logs go to stderr in JSON mode; add `--dry-run` to preview without committing.
 - Read NUL-delimited staged paths and pass Git arguments directly, preserving Unicode, whitespace and literal special characters.
 - Git read failures return nonzero rather than masquerading as an empty successful index.
-- Validation: 14 existing checks plus 7 real-CLI scenarios passed on Windows / Node.js 24.18.0. npm release version is unchanged.
+- Validation: 14 existing checks plus 7 real-CLI scenarios passed on Windows / Node.js 24.18.0.
 
 ## [1.0.0] - 2026-08-19
 

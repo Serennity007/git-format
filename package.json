@@ -1,12 +1,17 @@
 {
   "name": "@liangzhengtao/git-format",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Format git commit messages according to conventional commits",
-  "main": "src/index.js",
   "bin": {
     "git-format": "./bin/cli.js",
     "gf": "./bin/cli.js"
   },
+  "files": [
+    "bin/",
+    "README*.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
   "scripts": {
     "test": "node test/test.js && node test/cli.integration.js"
   },
